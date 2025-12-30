@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Rameshwaram Cafe | Authentic South Indian</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-gold: #D4AF37;
+            --deep-green: #0b3d2e;
+            --dark-bg: #121212;
+            --text-light: #f4f4f4;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            scroll-behavior: smooth;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background: rgba(0,0,0,0.8);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--primary-gold);
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 400;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-gold);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1610192244261-3f33de3f55e4?auto=format&fit=crop&q=80&w=1600') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--primary-gold);
+        }
+
+        /* Open Kitchen Section */
+        .open-kitchen {
+            padding: 80px 10%;
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            background-color: #1a1a1a;
+        }
+
+        .kitchen-text { flex: 1; }
+        .kitchen-visual { 
+            flex: 1; 
+            border: 2px solid var(--primary-gold);
+            padding: 10px;
+        }
+
+        .kitchen-visual img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .badge {
+            background: var(--primary-gold);
+            color: black;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        /* Menu Section */
+        .menu-section {
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            margin-top: 40px;
+            border-collapse: collapse;
+        }
+
+        th {
+            border-bottom: 2px solid var(--primary-gold);
+            padding: 15px;
+            color: var(--primary-gold);
+            font-size: 1.2rem;
+        }
+
+        td {
+            padding: 20px;
+            border-bottom: 1px solid #333;
+        }
+
+        .dish-name { font-weight: 600; font-size: 1.1rem; }
+        .price { color: var(--primary-gold); font-weight: bold; }
+
+        /* Footer */
+        footer {
+            padding: 40px;
+            text-align: center;
+            background: #000;
+            border-top: 1px solid #333;
+        }
+
+        .btn {
+            background: var(--primary-gold);
+            color: black;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">THE RAMESHWARAM CAFE</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#kitchen">Open Kitchen</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Tradition Sizzling on a Plate</h1>
+        <p>Premium Ghee Podi Idlis | Iconic Filter Coffee | 100% Transparency</p>
+        <br>
+        <a href="#menu" class="btn">View Full Menu</a>
+    </section>
+
+    <section class="open-kitchen" id="kitchen">
+        <div class="kitchen-text">
+            <span class="badge">LIVE KITCHEN</span>
+            <h2>See What You Eat</h2>
+            <p>Our 24/7 Open Kitchen allows you to witness the hygiene and artistry behind every dish. No walls, no secrets—just the aromatic smoke of fresh ghee and the rhythmic sound of crispy dosas being flipped.</p>
+            <ul style="list-style: none; padding: 0;">
+                <li>✅ Zero Reused Oil</li>
+                <li>✅ High-Grade Desi Ghee</li>
+                <li>✅ 100% Visual Accountability</li>
+            </ul>
+        </div>
+        <div class="kitchen-visual">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=800" alt="Open Kitchen">
+        </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+        <h2>Our Signature Flavors</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Dish</th>
+                    <th>Description</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="dish-name">Ghee Podi Idli (2 Pcs)</td>
+                    <td>Soft idlis smeared with secret spice mix and pure ghee.</td>
+                    <td class="price">₹110</td>
+                </tr>
+                <tr>
+                    <td class="dish-name">Open Butter Masala Dosa</td>
+                    <td>Crispy, thick dosa topped with fresh white butter.</td>
+                    <td class="price">₹145</td>
+                </tr>
+                <tr>
+                    <td class="dish-name">Garlic Roast Dosa</td>
+                    <td>Infused with roasted garlic and house chutney.</td>
+                    <td class="price">₹130</td>
+                </tr>
+                <tr>
+                    <td class="dish-name">Rameshwaram Filter Coffee</td>
+                    <td>The iconic brew that keeps Bengaluru running.</td>
+                    <td class="price">₹40</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer id="contact">
+        <p>&copy; 2024 The Rameshwaram Cafe. All Rights Reserved.</p>
+        <p>Bengaluru | Hyderabad | Dubai</p>
+    </footer>
+
+</body>
+</html>
